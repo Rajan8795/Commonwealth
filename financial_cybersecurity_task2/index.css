@@ -1,0 +1,31 @@
+* { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f4f7fb; color: #17233b; line-height: 1.6; }
+.site-header { color: white; background: linear-gradient(135deg, #102a56, #176b87); }
+.navbar { max-width: 1100px; margin: 0 auto; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; }
+.brand { color: white; font-size: 21px; font-weight: 700; text-decoration: none; letter-spacing: .3px; }
+.brand span { color: #75e0cf; }
+.nav-link { color: white; text-decoration: none; font-weight: 600; }
+.nav-link:hover { color: #75e0cf; }
+.hero { max-width: 1100px; margin: 0 auto; padding: 78px 24px 92px; }
+.eyebrow { color: #75e0cf; font-size: 13px; font-weight: 700; letter-spacing: 2px; }
+h1 { max-width: 760px; margin: 12px 0; font-size: clamp(36px, 6vw, 58px); line-height: 1.12; }
+.hero-text { max-width: 650px; color: #e0edf5; font-size: 18px; }
+.button { display: inline-block; margin-top: 18px; padding: 12px 20px; border-radius: 7px; background: #75e0cf; color: #102a56; font-weight: 700; text-decoration: none; }
+.button:hover { background: #a1f0e4; }
+main { max-width: 1100px; margin: 0 auto; padding: 52px 24px; }
+.intro { max-width: 760px; margin-bottom: 32px; }
+.intro h2 { margin-top: 0; color: #102a56; font-size: 29px; }
+.intro p { color: #5c687c; }
+.tips { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.tip-card { padding: 25px; border: 1px solid #e2e8f0; border-radius: 12px; background: white; box-shadow: 0 8px 24px rgba(16, 42, 86, .05); }
+.tip-number { color: #168b8a; font-size: 14px; font-weight: 700; letter-spacing: 1px; }
+.tip-card h2 { margin: 10px 0 8px; color: #102a56; font-size: 20px; }
+.tip-card p { margin: 0; color: #5c687c; font-size: 15px; }
+.reminder { margin-top: 30px; padding: 25px 28px; border-left: 5px solid #168b8a; border-radius: 8px; background: #e5f5f3; }
+.reminder h2 { margin: 0 0 5px; color: #102a56; font-size: 22px; }
+.reminder p { margin: 0; color: #5c687c; }
+footer { padding: 22px 24px; background: #102a56; color: #dce7f2; text-align: center; font-size: 13px; }
+footer p { margin: 0; }
+@media (max-width: 700px) { .tips { grid-template-columns: 1fr; } .hero { padding: 58px 20px 68px; } main { padding: 42px 20px; } }
+@media (max-width: 420px) { .navbar { padding: 18px; } .brand { font-size: 19px; } .nav-link { font-size: 14px; } .hero h1 { font-size: 36px; } }

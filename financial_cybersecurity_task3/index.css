@@ -1,0 +1,399 @@
+
+/* COLOUR VARIABLES */
+
+:root {
+    --primary-yellow: #FFCC00;
+    --beacon-yellow: #FFFF00;
+
+    --gray: #BEBEB9;
+    --light-gray: #EBEBEB;
+
+    --black: #1E1E1E;
+    --white: #FFFFFF;
+}
+
+
+/* GLOBAL STYLING */
+
+* {
+    box-sizing: border-box;
+
+    font-family: "Gill Sans",
+                 "Lucida Sans",
+                 sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+
+    background: var(--white);
+
+    color: var(--black);
+
+    font-size: 18pt;
+
+    line-height: 1.5;
+}
+
+
+/* HEADER */
+
+.site-header {
+
+    background: var(--black);
+
+    color: var(--white);
+
+    border-bottom: 12px solid var(--primary-yellow);
+}
+
+
+/* NAVIGATION */
+
+.navbar {
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 22px 32px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+.brand {
+
+    color: var(--white);
+
+    font-size: 24pt;
+
+    font-weight: bold;
+
+    text-decoration: none;
+}
+
+.brand span {
+
+    color: var(--primary-yellow);
+}
+
+.nav-link {
+
+    color: var(--white);
+
+    font-size: 18pt;
+
+    font-weight: 600;
+
+    text-decoration: none;
+}
+
+.nav-link:hover {
+
+    color: var(--primary-yellow);
+}
+
+
+/* HERO SECTION */
+
+.hero {
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 70px 32px 84px;
+}
+
+.eyebrow {
+
+    color: var(--primary-yellow);
+
+    font-size: 18pt;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+
+/* MAIN TITLE - 70 PT */
+
+h1 {
+
+    max-width: 1000px;
+
+    margin: 16px 0 20px;
+
+    color: var(--white);
+
+    font-size: 70pt;
+
+    line-height: 1.08;
+}
+
+.hero-text {
+
+    max-width: 850px;
+
+    color: var(--white);
+
+    font-size: 18pt;
+}
+
+
+/* BUTTON */
+
+.button {
+
+    display: inline-block;
+
+    margin-top: 22px;
+
+    padding: 14px 24px;
+
+    border: 2px solid var(--primary-yellow);
+
+    border-radius: 4px;
+
+    background: var(--primary-yellow);
+
+    color: var(--black);
+
+    font-size: 18pt;
+
+    font-weight: bold;
+
+    text-decoration: none;
+}
+
+.button:hover {
+
+    background: var(--beacon-yellow);
+
+    border-color: var(--beacon-yellow);
+}
+
+
+/* MAIN CONTENT */
+
+main {
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 58px 32px;
+}
+
+
+/* INTRO SECTION */
+
+.intro {
+
+    margin-bottom: 36px;
+
+    padding: 30px;
+
+    background: var(--light-gray);
+
+    border-left: 10px solid var(--primary-yellow);
+}
+
+
+/* SUBHEADINGS - 38 PT */
+
+h2 {
+
+    margin-top: 0;
+
+    color: var(--black);
+
+    font-size: 38pt;
+
+    line-height: 1.15;
+}
+
+
+/* BODY TEXT - 18 PT */
+
+.intro p,
+.tip-card p,
+.reminder p {
+
+    color: var(--black);
+
+    font-size: 18pt;
+}
+
+
+/* TIPS GRID */
+
+.tips {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 22px;
+}
+
+
+/* TIP CARDS */
+
+.tip-card {
+
+    padding: 28px;
+
+    border: 2px solid var(--gray);
+
+    border-top: 9px solid var(--primary-yellow);
+
+    border-radius: 3px;
+
+    background: var(--white);
+}
+
+
+/* NUMBER BADGES */
+
+.tip-number {
+
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    padding: 4px 12px;
+
+    background: var(--primary-yellow);
+
+    color: var(--black);
+
+    font-size: 18pt;
+
+    font-weight: bold;
+}
+
+
+/* TIP HEADINGS */
+
+.tip-card h2 {
+
+    margin: 0 0 14px;
+
+    color: var(--black);
+
+    font-size: 38pt;
+}
+
+
+/* TIP PARAGRAPHS */
+
+.tip-card p {
+
+    margin: 0;
+}
+
+
+/* REMINDER SECTION */
+
+.reminder {
+
+    margin-top: 34px;
+
+    padding: 30px;
+
+    border: 2px solid var(--black);
+
+    background: var(--light-gray);
+}
+
+.reminder h2 {
+
+    margin-bottom: 12px;
+}
+
+
+/* FOOTER */
+
+footer {
+
+    padding: 26px 32px;
+
+    background: var(--black);
+
+    color: var(--white);
+
+    text-align: center;
+
+    font-size: 18pt;
+}
+
+footer p {
+
+    margin: 0;
+
+    color: var(--white);
+
+    font-size: 18pt;
+}
+
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    h1 {
+        font-size: 54pt;
+    }
+
+    h2,
+    .tip-card h2 {
+        font-size: 32pt;
+    }
+
+    .tips {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 560px) {
+
+    .navbar {
+        padding: 18px;
+    }
+
+    .hero {
+        padding: 48px 20px 58px;
+    }
+
+    main {
+        padding: 36px 18px;
+    }
+
+    h1 {
+        font-size: 42pt;
+    }
+
+    h2,
+    .tip-card h2 {
+        font-size: 28pt;
+    }
+
+    .intro,
+    .tip-card,
+    .reminder {
+        padding: 22px;
+    }
+}
